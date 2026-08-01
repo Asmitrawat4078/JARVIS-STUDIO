@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis - Project Antigravity AI OS",
+  "description": "Production-grade, modular AI Operating System featuring autonomous agent planning, graph memory, dynamic tool manager, module marketplace, and live execution HUD.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
